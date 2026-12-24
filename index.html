@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kulmiye Culinary & Grill — Restaurant Website & ERP Management System</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Global Platform Switcher Bar -->
+  <div class="top-switcher-bar no-print">
+    <div class="switcher-brand">
+      <span class="brand-dot"></span>
+      <span>Kulmiye RMS &amp; ERP</span>
+    </div>
+    <div class="switcher-pills">
+      <button class="switch-pill active" id="switch-to-website">🌐 Bogga Macmiilka</button>
+      <button class="switch-pill" id="switch-to-dashboard">📊 Maamulka (ERP)</button>
+    </div>
+    <div class="switcher-actions">
+      <button class="lang-btn" id="btn-toggle-lang">🌍 English (EN)</button>
+      <button class="reset-demo-btn" id="btn-reset-demo">↺ Dib u celi</button>
+    </div>
+  </div>
+
+  <!-- Public Customer Website View -->
+  <div id="view-website"></div>
+
+  <!-- Management ERP Dashboard View -->
+  <div id="view-dashboard" class="hidden"></div>
+
+  <!-- Cart & Checkout Slide-Over Drawer -->
+  <div id="cart-drawer-backdrop" class="drawer-backdrop hidden no-print">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="drawer-header">
+        <h3 id="cart-drawer-title" style="margin:0;">Gaarigaaga Dalabka</h3>
+        <button class="close-x-btn" id="cart-close-btn" aria-label="Close">×</button>
+      </div>
+      <div id="cart-drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Generic Action & Receipt QR Modal -->
+  <div id="app-modal-backdrop" class="modal-backdrop hidden no-print">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="app-modal-title">
+      <div class="modal-header">
+        <h3 id="app-modal-title" style="margin:0; font-size:1.08rem;">Details</h3>
+        <button class="close-x-btn" id="app-modal-close" aria-label="Close">×</button>
+      </div>
+      <div id="app-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Floating AI Chatbot Launcher & Widget -->
+  <button id="chat-fab" class="chat-fab no-print" aria-label="Open AI Chatbot">
+    <span>🤖</span>
+    <span id="chat-fab-label">Caawiyaha AI</span>
+  </button>
+
+  <section id="chat-widget" class="chat-widget hidden no-print" aria-label="Kulmiye AI Assistant">
+    <div class="chat-header">
+      <div>
+        <strong id="floating-chat-title">Caawiyaha AI ee Kulmiye</strong>
+        <div id="floating-chat-sub" style="font-size:0.72rem; color:#94A3B8;">Online • Soomaali &amp; English</div>
+      </div>
+      <button class="close-x-btn" id="chat-close-btn" style="background:rgba(255,255,255,0.14); color:#FFF;">×</button>
+    </div>
+    <div id="floating-chat-messages" class="chat-messages"></div>
+    <div id="floating-chat-prompts" class="chat-quick-prompts"></div>
+    <form id="floating-chat-form" class="chat-input-bar">
+      <input type="text" id="floating-chat-input" placeholder="Waydii wax ku saabsan..." />
+      <button type="submit">→</button>
+    </form>
+  </section>
+
+  <!-- Toast Stack -->
+  <div id="toast-stack" class="toast-stack no-print"></div>
+
+  <!-- Application Scripts -->
+  <script src="js/qr.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/website.js"></script>
+  <script src="js/erp-finance.js"></script>
+  <script src="js/erp-admin.js"></script>
+  <script src="js/erp-ops.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
